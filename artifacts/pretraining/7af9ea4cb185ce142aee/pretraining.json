@@ -1,0 +1,50 @@
+{
+  "epochs": 3,
+  "best_train_only_holdout_loss": 0.054905510917826965,
+  "seconds": 274.7025438089986,
+  "fit_rows": 139276,
+  "holdout_rows": 2860,
+  "holdout_ids_sha256": "92b2669c15511aaa7673a2bb08390a8f321736e3da3a2344352ca2a95b86e432",
+  "no_external_validation_or_test_used": true,
+  "mask_families": {
+    "timing": [
+      0,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "volume_length_rate": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      13,
+      14,
+      16
+    ],
+    "transport": [
+      3,
+      4,
+      11,
+      12
+    ],
+    "application_count": [
+      15
+    ],
+    "protocol": [
+      24,
+      25,
+      26,
+      27,
+      28
+    ]
+  }
+}

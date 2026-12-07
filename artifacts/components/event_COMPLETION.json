@@ -1,0 +1,12 @@
+{
+  "epochs": 27,
+  "best_epoch": 17,
+  "best_selection": [
+    0.7215001065416577,
+    0.7056538346189369,
+    0.6901311968367602
+  ],
+  "seconds": 182.85272292999434,
+  "test_used": false,
+  "this_is_an_internal_event_encoder_not_the_final_GNN": true
+}
