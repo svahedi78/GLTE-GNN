@@ -1,0 +1,22 @@
+{
+  "training_seconds_including_validation": 1238.6779832860047,
+  "pretraining_seconds": 525.5581531030039,
+  "epochs_run": 8,
+  "best_epoch": 1,
+  "stop_reason": "validation_patience",
+  "selection": "validation accuracy, then weighted-F1, then fixed-native Macro-F1",
+  "class_weights_train_only": [
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0,
+    1.0
+  ],
+  "trainable_parameters_supervised": 61342,
+  "prediction_sha256": "5f51aa4fe294b6cb8a45236eeb08cfdb205af1d0ae8d4680df8c1f9d385dbcce",
+  "new_method_is_GNN": true
+}

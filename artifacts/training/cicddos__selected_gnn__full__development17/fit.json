@@ -1,0 +1,8 @@
+{
+  "epochs": 30,
+  "best_epoch": 26,
+  "seconds": 83.94465353200212,
+  "test_used": false,
+  "frozen_graph_initialization": true,
+  "graph_still_used_at_inference": true
+}
