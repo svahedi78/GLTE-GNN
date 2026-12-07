@@ -1,0 +1,14 @@
+\begin{table}
+\caption{Existing fixed-weight core-GNN context changes, not retrained optimization and not the selected extension.}
+\label{tab:A03_core_context_sensitivity}
+\begin{tabular}{llllrlrrrrrrrrrrrrrrrrrrrrrrrrr}
+\toprule
+id & dataset & model & variant & seed & scope & rows & accuracy & log\_loss & multiclass\_brier & macro\_precision & macro\_recall & macro\_f1 & weighted\_precision & weighted\_recall & weighted\_f1 & micro\_precision & micro\_recall & micro\_f1 & macro\_ovr\_auroc\_present\_classes & macro\_ovr\_average\_precision\_present\_classes & auroc\_defined\_classes & micro\_ovr\_auroc & micro\_ovr\_average\_precision & ece\_15\_equal\_width\_bins & attack\_type\_macro\_precision & attack\_type\_macro\_recall & attack\_type\_macro\_f1 & attack\_typing\_accuracy & benign\_false\_alarm\_rate & attack\_detection\_miss\_rate \\
+\midrule
+cicddos\_\_proposed\_v1\_\_context\_k8\_\_seed17 & cicddos & proposed\_v1 & context\_k8 & 17 & fixed\_weight\_context\_robustness & 17588 & 0.5392 & 1.8447 & 0.6201 & 0.5715 & 0.4723 & 0.4353 & 0.5882 & 0.5392 & 0.4794 & 0.5392 & 0.5392 & 0.5392 & 0.8745 & 0.4803 & 9 & 0.9029 & 0.6154 & 0.1483 & 0.5393 & 0.4063 & 0.3764 & 0.5373 & 0.0000 & 0.0009 \\
+cicddos\_\_proposed\_v1\_\_context\_k128\_\_seed17 & cicddos & proposed\_v1 & context\_k128 & 17 & fixed\_weight\_context\_robustness & 17588 & 0.5091 & 2.1693 & 0.6926 & 0.6135 & 0.4434 & 0.4168 & 0.5927 & 0.5091 & 0.4373 & 0.5091 & 0.5091 & 0.5091 & 0.8951 & 0.4987 & 9 & 0.9028 & 0.5861 & 0.1876 & 0.5853 & 0.3738 & 0.3548 & 0.5071 & 0.0000 & 0.0008 \\
+cicddos\_\_proposed\_v1\_\_context\_w15\_\_seed17 & cicddos & proposed\_v1 & context\_w15 & 17 & fixed\_weight\_context\_robustness & 17588 & 0.4994 & 2.1838 & 0.6908 & 0.5389 & 0.4446 & 0.4126 & 0.5271 & 0.4994 & 0.4235 & 0.4994 & 0.4994 & 0.4994 & 0.8826 & 0.4745 & 9 & 0.8960 & 0.5822 & 0.2060 & 0.5122 & 0.3752 & 0.3568 & 0.4973 & 0.0000 & 0.0014 \\
+cicddos\_\_proposed\_v1\_\_context\_w300\_\_seed17 & cicddos & proposed\_v1 & context\_w300 & 17 & fixed\_weight\_context\_robustness & 17588 & 0.4976 & 2.1844 & 0.6940 & 0.4856 & 0.4200 & 0.3995 & 0.4801 & 0.4976 & 0.4211 & 0.4976 & 0.4976 & 0.4976 & 0.8841 & 0.4912 & 9 & 0.8957 & 0.5802 & 0.2079 & 0.4322 & 0.3475 & 0.3302 & 0.4955 & 0.0000 & 0.0004 \\
+\bottomrule
+\end{tabular}
+\end{table}

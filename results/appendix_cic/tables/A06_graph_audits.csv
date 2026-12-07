@@ -1,0 +1,7 @@
+dataset,role,queries,passed,future_history,outside_window,cross_capture,future_DAG_edge,nonincident_DAG_edge,query_to_history
+cicddos,train,354343,True,0,0,0,0,0,0
+cicddos,validation,99078,True,0,0,0,0,0,0
+cicddos,test,17588,True,0,0,0,0,0,0
+unsw,train,142136,True,0,0,0,0,0,0
+unsw,validation,46207,True,0,0,0,0,0,0
+unsw,test,44387,True,0,0,0,0,0,0

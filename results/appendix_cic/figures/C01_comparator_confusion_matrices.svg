@@ -1,0 +1,1115 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="541.19952pt" height="449.838543pt" viewBox="0 0 541.19952 449.838543" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-01T16:01:40.716661</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.10.6, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 449.838543 
+L 541.19952 449.838543 
+L 541.19952 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 40.399141 158.438973 
+L 178.79952 158.438973 
+L 178.79952 20.038594 
+L 40.399141 20.038594 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#pb537ceb141)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAASEAAAEhCAYAAAAwHRYbAAAEzklEQVR4nO3WMYrUZxzH4ffdnbjKFrLELhKw8QBCsLD1FBLMBURjsSewi62tIGgveAZTCVZ2go2kCCQMFnHUcedvkzt8hHmeC3x/zMx+9p2b7bIMIPPy7T/p/t2nr9P9g3Qd2HsiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhIDU3GyXpT4C9tntZ6/T/Ws/X0z3vYSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhILWqDzjbLen+TNfHmPEB8cc/DuovYIxx6daTdP/d41/T/eOjw3TfSwhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUqv6gE/bs3T/+Kj9CN7/+zHd/+nkQrp/9f6LdH+MMf5+9lu6f3gw0/05230vISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQmpvtstRH0Dn55U66v371KN2n5yUEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIAalVfcC+O7n5IN1fv3qU7v/3+Wu6P8YYx0ftn8GyLOn+nDPd9xICUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgNT8sDlbygPuPX9Tzo/fb1xJ9y//eCHdXx3MdP/oh8N0/3uw26V/guOv9Sbd9xICUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgNTcbJelPODkxmk5P9Z/Pkz3a7td+vWPOdP5/2/4Do4I1b8BLyEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISM3z10+X8oD1yz/K+b335esu3T+38n9w3/kFACkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkDqG9mfUpmyVyRUAAAAAElFTkSuQmCC" id="image658ddf6ba1" transform="scale(1 -1) translate(0 -138.72)" x="40.399141" y="-19.718973" width="138.72" height="138.72"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1">
+      <defs>
+       <path id="mf69d063c2b" d="M 0 0 
+L 0 3.5 
+" style="stroke: #405667; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mf69d063c2b" x="48.088051" y="158.438973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_1">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(45.537071 190.070126) rotate(-70)">BENIGN</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="63.465871" y="158.438973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_2">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(62.779908 179.821941) rotate(-70)">DNS</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="78.84369" y="158.438973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_3">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(77.679648 182.448969) rotate(-70)">LDAP</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="94.22151" y="158.438973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_4">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(92.10922 187.65955) rotate(-70)">MSSQL</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="109.59933" y="158.438973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_5">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(109.119245 178.690653) rotate(-70)">NTP</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="124.97715" y="158.438973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_6">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(122.130401 191.695368) rotate(-70)">NetBIOS</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="140.35497" y="158.438973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_7">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(138.919399 183.94101) rotate(-70)">SNMP</text>
+     </g>
+    </g>
+    <g id="xtick_8">
+     <g id="line2d_8">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="155.73279" y="158.438973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_8">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(154.519256 182.720922) rotate(-70)">SSDP</text>
+     </g>
+    </g>
+    <g id="xtick_9">
+     <g id="line2d_9">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="171.11061" y="158.438973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_9">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(170.476496 179.537038) rotate(-70)">UDP</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_10">
+      <defs>
+       <path id="m6c32211563" d="M 0 0 
+L -3.5 0 
+" style="stroke: #405667; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m6c32211563" x="40.399141" y="27.727504" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_10">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="33.399141" y="30.121012" transform="rotate(-0 33.399141 30.121012)">BENIGN</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_11">
+      <g>
+       <use xlink:href="#m6c32211563" x="40.399141" y="43.105324" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_11">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="33.399141" y="45.498831" transform="rotate(-0 33.399141 45.498831)">DNS</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_12">
+      <g>
+       <use xlink:href="#m6c32211563" x="40.399141" y="58.483144" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_12">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="33.399141" y="60.876651" transform="rotate(-0 33.399141 60.876651)">LDAP</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_13">
+      <g>
+       <use xlink:href="#m6c32211563" x="40.399141" y="73.860964" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="33.399141" y="76.254471" transform="rotate(-0 33.399141 76.254471)">MSSQL</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#m6c32211563" x="40.399141" y="89.238783" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="33.399141" y="91.632291" transform="rotate(-0 33.399141 91.632291)">NTP</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#m6c32211563" x="40.399141" y="104.616603" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="33.399141" y="107.010111" transform="rotate(-0 33.399141 107.010111)">NetBIOS</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m6c32211563" x="40.399141" y="119.994423" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="33.399141" y="122.387931" transform="rotate(-0 33.399141 122.387931)">SNMP</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#m6c32211563" x="40.399141" y="135.372243" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="33.399141" y="137.765751" transform="rotate(-0 33.399141 137.765751)">SSDP</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m6c32211563" x="40.399141" y="150.750063" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="33.399141" y="153.143571" transform="rotate(-0 33.399141 153.143571)">UDP</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_3">
+    <path d="M 40.399141 158.438973 
+L 40.399141 20.038594 
+" style="fill: none; stroke: #b4c3d0; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_4">
+    <path d="M 40.399141 158.438973 
+L 178.79952 158.438973 
+" style="fill: none; stroke: #b4c3d0; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_19">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #20364a" x="109.59933" y="14.038594" transform="rotate(-0 109.59933 14.038594)">Selected GNN</text>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_5">
+    <path d="M 217.999141 158.438973 
+L 356.39952 158.438973 
+L 356.39952 20.038594 
+L 217.999141 20.038594 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p3a90adf926)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAASEAAAEhCAYAAAAwHRYbAAAErElEQVR4nO3WIW5UYRiG0TvtFIpADI6gMGgMlYQg2AiSgERgCAaBLSEsgrAABCFNaorEAWmCKYYwgqTTdqZzWcYj5pwNvJ+4ee4/WSzHcQAy7w6P0/2DH3/T/a10Hdh4IgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSA1LQ+ADbd7k77Fliu1um+lxCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpCaL5TiWB5zMF+X88Ozjt3T/w+O9dL82tp/fMAzDcHQ8T/fv3Z6l+1tbk3Y/XQc2nggBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhIDU5vViP5QEn87Nyfrh141q6//33v3T/zs3r6f79N1/S/WEYhoPnD+oTNpqXEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhITRbLcayPoDPbe5ruz4/20316XkJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkJrWB5wvL9P9qzvb6f7s4ct0f360n+7TW12u030vISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhITesDDn7+SfffH/5K9+efX6X7DMPZ8jLd393ZTvcvVut030sISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlKTxXIcywNmj16X88P804t0//R8le5fmbb/oem2/+Cm8wUAKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQGqye/fJWB4w//q2nAdiXkJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkPoP/UJVqro/PZoAAAAASUVORK5CYII=" id="image31921e8dd5" transform="scale(1 -1) translate(0 -138.72)" x="217.999141" y="-19.718973" width="138.72" height="138.72"/>
+   </g>
+   <g id="matplotlib.axis_3">
+    <g id="xtick_10">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="225.688051" y="158.438973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(223.137071 190.070126) rotate(-70)">BENIGN</text>
+     </g>
+    </g>
+    <g id="xtick_11">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="241.065871" y="158.438973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_21">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(240.379908 179.821941) rotate(-70)">DNS</text>
+     </g>
+    </g>
+    <g id="xtick_12">
+     <g id="line2d_21">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="256.44369" y="158.438973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_22">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(255.279648 182.448969) rotate(-70)">LDAP</text>
+     </g>
+    </g>
+    <g id="xtick_13">
+     <g id="line2d_22">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="271.82151" y="158.438973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_23">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(269.70922 187.65955) rotate(-70)">MSSQL</text>
+     </g>
+    </g>
+    <g id="xtick_14">
+     <g id="line2d_23">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="287.19933" y="158.438973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_24">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(286.719245 178.690653) rotate(-70)">NTP</text>
+     </g>
+    </g>
+    <g id="xtick_15">
+     <g id="line2d_24">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="302.57715" y="158.438973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_25">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(299.730401 191.695368) rotate(-70)">NetBIOS</text>
+     </g>
+    </g>
+    <g id="xtick_16">
+     <g id="line2d_25">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="317.95497" y="158.438973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_26">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(316.519399 183.94101) rotate(-70)">SNMP</text>
+     </g>
+    </g>
+    <g id="xtick_17">
+     <g id="line2d_26">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="333.33279" y="158.438973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_27">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(332.119256 182.720922) rotate(-70)">SSDP</text>
+     </g>
+    </g>
+    <g id="xtick_18">
+     <g id="line2d_27">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="348.71061" y="158.438973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_28">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(348.076496 179.537038) rotate(-70)">UDP</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_10">
+     <g id="line2d_28">
+      <g>
+       <use xlink:href="#m6c32211563" x="217.999141" y="27.727504" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_29">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="210.999141" y="30.121012" transform="rotate(-0 210.999141 30.121012)">BENIGN</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_29">
+      <g>
+       <use xlink:href="#m6c32211563" x="217.999141" y="43.105324" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_30">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="210.999141" y="45.498831" transform="rotate(-0 210.999141 45.498831)">DNS</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_30">
+      <g>
+       <use xlink:href="#m6c32211563" x="217.999141" y="58.483144" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_31">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="210.999141" y="60.876651" transform="rotate(-0 210.999141 60.876651)">LDAP</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_31">
+      <g>
+       <use xlink:href="#m6c32211563" x="217.999141" y="73.860964" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_32">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="210.999141" y="76.254471" transform="rotate(-0 210.999141 76.254471)">MSSQL</text>
+     </g>
+    </g>
+    <g id="ytick_14">
+     <g id="line2d_32">
+      <g>
+       <use xlink:href="#m6c32211563" x="217.999141" y="89.238783" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_33">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="210.999141" y="91.632291" transform="rotate(-0 210.999141 91.632291)">NTP</text>
+     </g>
+    </g>
+    <g id="ytick_15">
+     <g id="line2d_33">
+      <g>
+       <use xlink:href="#m6c32211563" x="217.999141" y="104.616603" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_34">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="210.999141" y="107.010111" transform="rotate(-0 210.999141 107.010111)">NetBIOS</text>
+     </g>
+    </g>
+    <g id="ytick_16">
+     <g id="line2d_34">
+      <g>
+       <use xlink:href="#m6c32211563" x="217.999141" y="119.994423" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_35">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="210.999141" y="122.387931" transform="rotate(-0 210.999141 122.387931)">SNMP</text>
+     </g>
+    </g>
+    <g id="ytick_17">
+     <g id="line2d_35">
+      <g>
+       <use xlink:href="#m6c32211563" x="217.999141" y="135.372243" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_36">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="210.999141" y="137.765751" transform="rotate(-0 210.999141 137.765751)">SSDP</text>
+     </g>
+    </g>
+    <g id="ytick_18">
+     <g id="line2d_36">
+      <g>
+       <use xlink:href="#m6c32211563" x="217.999141" y="150.750063" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_37">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="210.999141" y="153.143571" transform="rotate(-0 210.999141 153.143571)">UDP</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_6">
+    <path d="M 217.999141 158.438973 
+L 217.999141 20.038594 
+" style="fill: none; stroke: #b4c3d0; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_7">
+    <path d="M 217.999141 158.438973 
+L 356.39952 158.438973 
+" style="fill: none; stroke: #b4c3d0; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_38">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #20364a" x="287.19933" y="14.038594" transform="rotate(-0 287.19933 14.038594)">E-GraphSAGE · seed17</text>
+   </g>
+  </g>
+  <g id="axes_3">
+   <g id="patch_8">
+    <path d="M 395.599141 158.438973 
+L 533.99952 158.438973 
+L 533.99952 20.038594 
+L 395.599141 20.038594 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#peea1cd8dce)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAASEAAAEhCAYAAAAwHRYbAAAEr0lEQVR4nO3WMWpUYRiG0f9OEomgwmgldgFFsdUUsQq4AcE1WGllI2nFBUhqN+AGrG1TC4KFnQQsDEQkxmRyXcZT5JwNvD/MnYdvOjmb5wFcWsvHL9P9RboOXHoiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSA1HRyNs/lA55/OCjnx5vdu+n+o61lul+b289vjDHGz+PTdP/WtSvp/tpiSvddQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQml58/DKXD3j/7GE5n/t2+Dvdv3f7erp/8P1Xuj/GGNtbN9P989VFul9zCQEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSA1HRyNs/1I+gst1+l+0cH++k+Y8xxAlxCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJBarx8wz3O6P01Tur/ceZ3uHx3sp/uri/b3H2OMtUX7DdTq/4BLCEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJS08nZPJcPWD59W86Pw0976f7mxlq6D+eri3TfJQSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBqfX6Afd3n6T7mxtr6f7XH8fp/oM7N9L9P6fn6f4YY1yNv4HFYkr3z1dzuu8SAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhIDUtLmzN5cPOPr8rpyHS+/vv1W67xICUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgNR/IZZOI7MuJYcAAAAASUVORK5CYII=" id="image9e492a03af" transform="scale(1 -1) translate(0 -138.72)" x="395.599141" y="-19.718973" width="138.72" height="138.72"/>
+   </g>
+   <g id="matplotlib.axis_5">
+    <g id="xtick_19">
+     <g id="line2d_37">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="403.288051" y="158.438973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_39">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(400.737071 190.070126) rotate(-70)">BENIGN</text>
+     </g>
+    </g>
+    <g id="xtick_20">
+     <g id="line2d_38">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="418.665871" y="158.438973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_40">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(417.979908 179.821941) rotate(-70)">DNS</text>
+     </g>
+    </g>
+    <g id="xtick_21">
+     <g id="line2d_39">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="434.04369" y="158.438973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_41">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(432.879648 182.448969) rotate(-70)">LDAP</text>
+     </g>
+    </g>
+    <g id="xtick_22">
+     <g id="line2d_40">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="449.42151" y="158.438973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_42">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(447.30922 187.65955) rotate(-70)">MSSQL</text>
+     </g>
+    </g>
+    <g id="xtick_23">
+     <g id="line2d_41">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="464.79933" y="158.438973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_43">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(464.319245 178.690653) rotate(-70)">NTP</text>
+     </g>
+    </g>
+    <g id="xtick_24">
+     <g id="line2d_42">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="480.17715" y="158.438973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_44">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(477.330401 191.695368) rotate(-70)">NetBIOS</text>
+     </g>
+    </g>
+    <g id="xtick_25">
+     <g id="line2d_43">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="495.55497" y="158.438973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_45">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(494.119399 183.94101) rotate(-70)">SNMP</text>
+     </g>
+    </g>
+    <g id="xtick_26">
+     <g id="line2d_44">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="510.93279" y="158.438973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_46">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(509.719256 182.720922) rotate(-70)">SSDP</text>
+     </g>
+    </g>
+    <g id="xtick_27">
+     <g id="line2d_45">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="526.31061" y="158.438973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_47">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(525.676496 179.537038) rotate(-70)">UDP</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_6">
+    <g id="ytick_19">
+     <g id="line2d_46">
+      <g>
+       <use xlink:href="#m6c32211563" x="395.599141" y="27.727504" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_48">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="388.599141" y="30.121012" transform="rotate(-0 388.599141 30.121012)">BENIGN</text>
+     </g>
+    </g>
+    <g id="ytick_20">
+     <g id="line2d_47">
+      <g>
+       <use xlink:href="#m6c32211563" x="395.599141" y="43.105324" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_49">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="388.599141" y="45.498831" transform="rotate(-0 388.599141 45.498831)">DNS</text>
+     </g>
+    </g>
+    <g id="ytick_21">
+     <g id="line2d_48">
+      <g>
+       <use xlink:href="#m6c32211563" x="395.599141" y="58.483144" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_50">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="388.599141" y="60.876651" transform="rotate(-0 388.599141 60.876651)">LDAP</text>
+     </g>
+    </g>
+    <g id="ytick_22">
+     <g id="line2d_49">
+      <g>
+       <use xlink:href="#m6c32211563" x="395.599141" y="73.860964" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_51">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="388.599141" y="76.254471" transform="rotate(-0 388.599141 76.254471)">MSSQL</text>
+     </g>
+    </g>
+    <g id="ytick_23">
+     <g id="line2d_50">
+      <g>
+       <use xlink:href="#m6c32211563" x="395.599141" y="89.238783" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_52">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="388.599141" y="91.632291" transform="rotate(-0 388.599141 91.632291)">NTP</text>
+     </g>
+    </g>
+    <g id="ytick_24">
+     <g id="line2d_51">
+      <g>
+       <use xlink:href="#m6c32211563" x="395.599141" y="104.616603" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_53">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="388.599141" y="107.010111" transform="rotate(-0 388.599141 107.010111)">NetBIOS</text>
+     </g>
+    </g>
+    <g id="ytick_25">
+     <g id="line2d_52">
+      <g>
+       <use xlink:href="#m6c32211563" x="395.599141" y="119.994423" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_54">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="388.599141" y="122.387931" transform="rotate(-0 388.599141 122.387931)">SNMP</text>
+     </g>
+    </g>
+    <g id="ytick_26">
+     <g id="line2d_53">
+      <g>
+       <use xlink:href="#m6c32211563" x="395.599141" y="135.372243" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_55">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="388.599141" y="137.765751" transform="rotate(-0 388.599141 137.765751)">SSDP</text>
+     </g>
+    </g>
+    <g id="ytick_27">
+     <g id="line2d_54">
+      <g>
+       <use xlink:href="#m6c32211563" x="395.599141" y="150.750063" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_56">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="388.599141" y="153.143571" transform="rotate(-0 388.599141 153.143571)">UDP</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_9">
+    <path d="M 395.599141 158.438973 
+L 395.599141 20.038594 
+" style="fill: none; stroke: #b4c3d0; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_10">
+    <path d="M 395.599141 158.438973 
+L 533.99952 158.438973 
+" style="fill: none; stroke: #b4c3d0; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_57">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #20364a" x="464.79933" y="14.038594" transform="rotate(-0 464.79933 14.038594)">NE-GConv · seed17</text>
+   </g>
+  </g>
+  <g id="axes_4">
+   <g id="patch_11">
+    <path d="M 40.399141 396.038973 
+L 178.79952 396.038973 
+L 178.79952 257.638594 
+L 40.399141 257.638594 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#pa8b1051465)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAASEAAAEhCAYAAAAwHRYbAAAEw0lEQVR4nO3WPY5OYRyH4efMjI8CyTQ+ohSJRoTEAhgLsAC9hkZDIhQ2oJkVKHUSjWqSiU6nkJDQIoqRIO/wZhzLuCXvdW3g9y/OufNMi+U8D1bWx68/0/1zp46l+/+D28/fpvu3Lp9J99fSdWDliRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUhv1AbTW16b6hJV36sSRdP/Lr/1030sISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlLTYjnP5QGfv++X8+P+y3fp/rNbV9L92tx+fmOMMXbef0v3r184me7XvISAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhIDUtlvNcH7HKPnz+ke6fP30s3b/08FW6P8YYrx9tpfvHj26k+9M0pfteQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgNS2W81wfQWfz6p10f+/NdrpPz0sISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIb9QGrbvPqnXR/7812ug9eQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQmhbLeS4P2Hq6W86PuzfOpfs3L55N96HmJQSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBqWmxnOfygM1rj8v5sbfzJN2v/V4epPtHDq2n+/+Dg7/pLzjW16Z030sISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIb9168Sw/Y23mS7q+6p7uf0v0HW+fT/THG2P9zkO4fPbye7te8hICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEg9Q84Q1CryjoYqwAAAABJRU5ErkJggg==" id="image82ae51404a" transform="scale(1 -1) translate(0 -138.72)" x="40.399141" y="-257.318973" width="138.72" height="138.72"/>
+   </g>
+   <g id="matplotlib.axis_7">
+    <g id="xtick_28">
+     <g id="line2d_55">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="48.088051" y="396.038973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_58">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(45.537071 427.670126) rotate(-70)">BENIGN</text>
+     </g>
+    </g>
+    <g id="xtick_29">
+     <g id="line2d_56">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="63.465871" y="396.038973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_59">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(62.779908 417.421941) rotate(-70)">DNS</text>
+     </g>
+    </g>
+    <g id="xtick_30">
+     <g id="line2d_57">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="78.84369" y="396.038973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_60">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(77.679648 420.048969) rotate(-70)">LDAP</text>
+     </g>
+    </g>
+    <g id="xtick_31">
+     <g id="line2d_58">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="94.22151" y="396.038973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_61">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(92.10922 425.25955) rotate(-70)">MSSQL</text>
+     </g>
+    </g>
+    <g id="xtick_32">
+     <g id="line2d_59">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="109.59933" y="396.038973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_62">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(109.119245 416.290653) rotate(-70)">NTP</text>
+     </g>
+    </g>
+    <g id="xtick_33">
+     <g id="line2d_60">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="124.97715" y="396.038973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_63">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(122.130401 429.295368) rotate(-70)">NetBIOS</text>
+     </g>
+    </g>
+    <g id="xtick_34">
+     <g id="line2d_61">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="140.35497" y="396.038973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_64">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(138.919399 421.54101) rotate(-70)">SNMP</text>
+     </g>
+    </g>
+    <g id="xtick_35">
+     <g id="line2d_62">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="155.73279" y="396.038973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_65">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(154.519256 420.320922) rotate(-70)">SSDP</text>
+     </g>
+    </g>
+    <g id="xtick_36">
+     <g id="line2d_63">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="171.11061" y="396.038973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_66">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(170.476496 417.137038) rotate(-70)">UDP</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_8">
+    <g id="ytick_28">
+     <g id="line2d_64">
+      <g>
+       <use xlink:href="#m6c32211563" x="40.399141" y="265.327504" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_67">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="33.399141" y="267.721012" transform="rotate(-0 33.399141 267.721012)">BENIGN</text>
+     </g>
+    </g>
+    <g id="ytick_29">
+     <g id="line2d_65">
+      <g>
+       <use xlink:href="#m6c32211563" x="40.399141" y="280.705324" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_68">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="33.399141" y="283.098831" transform="rotate(-0 33.399141 283.098831)">DNS</text>
+     </g>
+    </g>
+    <g id="ytick_30">
+     <g id="line2d_66">
+      <g>
+       <use xlink:href="#m6c32211563" x="40.399141" y="296.083144" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_69">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="33.399141" y="298.476651" transform="rotate(-0 33.399141 298.476651)">LDAP</text>
+     </g>
+    </g>
+    <g id="ytick_31">
+     <g id="line2d_67">
+      <g>
+       <use xlink:href="#m6c32211563" x="40.399141" y="311.460964" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_70">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="33.399141" y="313.854471" transform="rotate(-0 33.399141 313.854471)">MSSQL</text>
+     </g>
+    </g>
+    <g id="ytick_32">
+     <g id="line2d_68">
+      <g>
+       <use xlink:href="#m6c32211563" x="40.399141" y="326.838783" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_71">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="33.399141" y="329.232291" transform="rotate(-0 33.399141 329.232291)">NTP</text>
+     </g>
+    </g>
+    <g id="ytick_33">
+     <g id="line2d_69">
+      <g>
+       <use xlink:href="#m6c32211563" x="40.399141" y="342.216603" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_72">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="33.399141" y="344.610111" transform="rotate(-0 33.399141 344.610111)">NetBIOS</text>
+     </g>
+    </g>
+    <g id="ytick_34">
+     <g id="line2d_70">
+      <g>
+       <use xlink:href="#m6c32211563" x="40.399141" y="357.594423" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_73">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="33.399141" y="359.987931" transform="rotate(-0 33.399141 359.987931)">SNMP</text>
+     </g>
+    </g>
+    <g id="ytick_35">
+     <g id="line2d_71">
+      <g>
+       <use xlink:href="#m6c32211563" x="40.399141" y="372.972243" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_74">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="33.399141" y="375.365751" transform="rotate(-0 33.399141 375.365751)">SSDP</text>
+     </g>
+    </g>
+    <g id="ytick_36">
+     <g id="line2d_72">
+      <g>
+       <use xlink:href="#m6c32211563" x="40.399141" y="388.350063" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_75">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="33.399141" y="390.743571" transform="rotate(-0 33.399141 390.743571)">UDP</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_12">
+    <path d="M 40.399141 396.038973 
+L 40.399141 257.638594 
+" style="fill: none; stroke: #b4c3d0; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_13">
+    <path d="M 40.399141 396.038973 
+L 178.79952 396.038973 
+" style="fill: none; stroke: #b4c3d0; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_76">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #20364a" x="109.59933" y="251.638594" transform="rotate(-0 109.59933 251.638594)">NEGAT encoder · seed17</text>
+   </g>
+  </g>
+  <g id="axes_5">
+   <g id="patch_14">
+    <path d="M 217.999141 396.038973 
+L 356.39952 396.038973 
+L 356.39952 257.638594 
+L 217.999141 257.638594 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p955e62d371)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAASEAAAEhCAYAAAAwHRYbAAAEyklEQVR4nO3WsY5McRyG4XN2BysSyUpUNBQUohIKFyA6LkKhILQahUK9iVUrtSohehEKFLKhEIlCtrFE2GzG7nEZr2Se5wa+XzIz7/zH7fk0DaGpnR/GcUz3a3effUz3710+ne7/D15sbKb7xw8fTPeX0nVg4YkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlKz+oBxHOsTFtqpoyv1CQvv/eavdP/kkUPpvpcQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKTG7fk0lQf8/DMv54fH776m+9cvnkz3GYbbTz6k+2tXz6T7U5sALyGgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISI2/d/am8oClpbGcz3369ivdP3H0ULr/dONbuj8Mw3Dl7LF0f6/9CQ4PX35O972EgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBq3J5PU30EndXzN9L9rTfr6T49LyEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISM3qAxbd6oWb6f7Wm/V0H7yEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISA1qw94++VHun/t0et0f+v1g3SfYdiZ76b7B/Ytp/s1LyEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISI3b82kqD1i9dL+cH74/v5Pu1+a76cc/7J/5H5z/3Uv3Z8tjuu8bAKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAGpceXcrak8YOvVWjm/8Hb30o9/WF4a0316XkJASoSAlAgBKRECUiIEpEQISIkQkBIhICVCQEqEgJQIASkRAlIiBKRECEiJEJASISAlQkBKhICUCAEpEQJSIgSkRAhIiRCQEiEgJUJASoSAlAgBKRECUiIEpEQISIkQkPoHERdYq6s4pAEAAAAASUVORK5CYII=" id="imagef3a746fcb4" transform="scale(1 -1) translate(0 -138.72)" x="217.999141" y="-257.318973" width="138.72" height="138.72"/>
+   </g>
+   <g id="matplotlib.axis_9">
+    <g id="xtick_37">
+     <g id="line2d_73">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="225.688051" y="396.038973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_77">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(223.137071 427.670126) rotate(-70)">BENIGN</text>
+     </g>
+    </g>
+    <g id="xtick_38">
+     <g id="line2d_74">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="241.065871" y="396.038973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_78">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(240.379908 417.421941) rotate(-70)">DNS</text>
+     </g>
+    </g>
+    <g id="xtick_39">
+     <g id="line2d_75">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="256.44369" y="396.038973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_79">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(255.279648 420.048969) rotate(-70)">LDAP</text>
+     </g>
+    </g>
+    <g id="xtick_40">
+     <g id="line2d_76">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="271.82151" y="396.038973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_80">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(269.70922 425.25955) rotate(-70)">MSSQL</text>
+     </g>
+    </g>
+    <g id="xtick_41">
+     <g id="line2d_77">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="287.19933" y="396.038973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_81">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(286.719245 416.290653) rotate(-70)">NTP</text>
+     </g>
+    </g>
+    <g id="xtick_42">
+     <g id="line2d_78">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="302.57715" y="396.038973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_82">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(299.730401 429.295368) rotate(-70)">NetBIOS</text>
+     </g>
+    </g>
+    <g id="xtick_43">
+     <g id="line2d_79">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="317.95497" y="396.038973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_83">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(316.519399 421.54101) rotate(-70)">SNMP</text>
+     </g>
+    </g>
+    <g id="xtick_44">
+     <g id="line2d_80">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="333.33279" y="396.038973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_84">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(332.119256 420.320922) rotate(-70)">SSDP</text>
+     </g>
+    </g>
+    <g id="xtick_45">
+     <g id="line2d_81">
+      <g>
+       <use xlink:href="#mf69d063c2b" x="348.71061" y="396.038973" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_85">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; fill: #405667" transform="translate(348.076496 417.137038) rotate(-70)">UDP</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_10">
+    <g id="ytick_37">
+     <g id="line2d_82">
+      <g>
+       <use xlink:href="#m6c32211563" x="217.999141" y="265.327504" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_86">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="210.999141" y="267.721012" transform="rotate(-0 210.999141 267.721012)">BENIGN</text>
+     </g>
+    </g>
+    <g id="ytick_38">
+     <g id="line2d_83">
+      <g>
+       <use xlink:href="#m6c32211563" x="217.999141" y="280.705324" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_87">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="210.999141" y="283.098831" transform="rotate(-0 210.999141 283.098831)">DNS</text>
+     </g>
+    </g>
+    <g id="ytick_39">
+     <g id="line2d_84">
+      <g>
+       <use xlink:href="#m6c32211563" x="217.999141" y="296.083144" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_88">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="210.999141" y="298.476651" transform="rotate(-0 210.999141 298.476651)">LDAP</text>
+     </g>
+    </g>
+    <g id="ytick_40">
+     <g id="line2d_85">
+      <g>
+       <use xlink:href="#m6c32211563" x="217.999141" y="311.460964" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_89">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="210.999141" y="313.854471" transform="rotate(-0 210.999141 313.854471)">MSSQL</text>
+     </g>
+    </g>
+    <g id="ytick_41">
+     <g id="line2d_86">
+      <g>
+       <use xlink:href="#m6c32211563" x="217.999141" y="326.838783" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_90">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="210.999141" y="329.232291" transform="rotate(-0 210.999141 329.232291)">NTP</text>
+     </g>
+    </g>
+    <g id="ytick_42">
+     <g id="line2d_87">
+      <g>
+       <use xlink:href="#m6c32211563" x="217.999141" y="342.216603" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_91">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="210.999141" y="344.610111" transform="rotate(-0 210.999141 344.610111)">NetBIOS</text>
+     </g>
+    </g>
+    <g id="ytick_43">
+     <g id="line2d_88">
+      <g>
+       <use xlink:href="#m6c32211563" x="217.999141" y="357.594423" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_92">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="210.999141" y="359.987931" transform="rotate(-0 210.999141 359.987931)">SNMP</text>
+     </g>
+    </g>
+    <g id="ytick_44">
+     <g id="line2d_89">
+      <g>
+       <use xlink:href="#m6c32211563" x="217.999141" y="372.972243" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_93">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="210.999141" y="375.365751" transform="rotate(-0 210.999141 375.365751)">SSDP</text>
+     </g>
+    </g>
+    <g id="ytick_45">
+     <g id="line2d_90">
+      <g>
+       <use xlink:href="#m6c32211563" x="217.999141" y="388.350063" style="fill: #405667; stroke: #405667; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_94">
+      <text style="font-size: 6.3px; font-family: 'DejaVu Sans'; text-anchor: end; fill: #405667" x="210.999141" y="390.743571" transform="rotate(-0 210.999141 390.743571)">UDP</text>
+     </g>
+    </g>
+   </g>
+   <g id="patch_15">
+    <path d="M 217.999141 396.038973 
+L 217.999141 257.638594 
+" style="fill: none; stroke: #b4c3d0; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="patch_16">
+    <path d="M 217.999141 396.038973 
+L 356.39952 396.038973 
+" style="fill: none; stroke: #b4c3d0; stroke-width: 0.8; stroke-linejoin: miter; stroke-linecap: square"/>
+   </g>
+   <g id="text_95">
+    <text style="font-weight: 700; font-size: 9px; font-family: 'DejaVu Sans'; text-anchor: middle; fill: #20364a" x="287.19933" y="251.638594" transform="rotate(-0 287.19933 251.638594)">E-ResGAT · seed17</text>
+   </g>
+  </g>
+  <g id="axes_6"/>
+ </g>
+ <defs>
+  <clipPath id="pb537ceb141">
+   <rect x="40.399141" y="20.038594" width="138.400379" height="138.400379"/>
+  </clipPath>
+  <clipPath id="p3a90adf926">
+   <rect x="217.999141" y="20.038594" width="138.400379" height="138.400379"/>
+  </clipPath>
+  <clipPath id="peea1cd8dce">
+   <rect x="395.599141" y="20.038594" width="138.400379" height="138.400379"/>
+  </clipPath>
+  <clipPath id="pa8b1051465">
+   <rect x="40.399141" y="257.638594" width="138.400379" height="138.400379"/>
+  </clipPath>
+  <clipPath id="p955e62d371">
+   <rect x="217.999141" y="257.638594" width="138.400379" height="138.400379"/>
+  </clipPath>
+ </defs>
+</svg>
