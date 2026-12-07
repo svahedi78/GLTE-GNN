@@ -1,0 +1,86 @@
+{
+  "protocol": "group_stratified_offline_multiclass",
+  "group_definition": "label-independent quantized base-flow signature; ports excluded even in sensitivity experiments",
+  "group_folds": 5,
+  "split_seed": 2026,
+  "validation_fold": 4,
+  "test_fold": 3,
+  "nominal_train_validation_test": [
+    0.6,
+    0.2,
+    0.2
+  ],
+  "label_balance_objective": 0.03548902276800665,
+  "distinct_feature_groups_per_class": {
+    "Analysis": 126,
+    "BENIGN": 180277,
+    "Backdoor": 106,
+    "DoS": 566,
+    "Exploits": 3019,
+    "Fuzzers": 1981,
+    "Generic": 471,
+    "Reconnaissance": 739,
+    "Shellcode": 152,
+    "Worms": 16
+  },
+  "temporal_scope": "Each partition is replayed chronologically with strictly historical context. Training and test time ranges can overlap: this is NOT a global forward-time deployment test.",
+  "partitions": {
+    "train": {
+      "after": 142136,
+      "fraction": 0.6107334679671722,
+      "class_counts": {
+        "Analysis": 130,
+        "BENIGN": 127436,
+        "Backdoor": 133,
+        "DoS": 712,
+        "Exploits": 2283,
+        "Fuzzers": 1473,
+        "Generic": 9076,
+        "Reconnaissance": 781,
+        "Shellcode": 102,
+        "Worms": 10
+      },
+      "feature_groups": 112155,
+      "min_time": 1421927415.0,
+      "max_time": 1424262069.0
+    },
+    "validation": {
+      "after": 46207,
+      "fraction": 0.1985433764448073,
+      "class_counts": {
+        "Analysis": 77,
+        "BENIGN": 41640,
+        "Backdoor": 54,
+        "DoS": 334,
+        "Exploits": 822,
+        "Fuzzers": 515,
+        "Generic": 2440,
+        "Reconnaissance": 300,
+        "Shellcode": 22,
+        "Worms": 3
+      },
+      "feature_groups": 37460,
+      "min_time": 1421927427.0,
+      "max_time": 1424262069.0
+    },
+    "test": {
+      "after": 44387,
+      "fraction": 0.19072315558802044,
+      "class_counts": {
+        "Analysis": 66,
+        "BENIGN": 41826,
+        "Backdoor": 59,
+        "DoS": 275,
+        "Exploits": 783,
+        "Fuzzers": 457,
+        "Generic": 658,
+        "Reconnaissance": 229,
+        "Shellcode": 31,
+        "Worms": 3
+      },
+      "feature_groups": 37406,
+      "min_time": 1421927426.0,
+      "max_time": 1424262068.0
+    }
+  }
+}

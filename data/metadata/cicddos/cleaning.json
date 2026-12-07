@@ -1,0 +1,558 @@
+{
+  "input_rows": 559302,
+  "raw_class_counts": {
+    "BENIGN": 513,
+    "DrDoS_DNS": 101601,
+    "DrDoS_LDAP": 43393,
+    "DrDoS_MSSQL": 90391,
+    "DrDoS_NTP": 24083,
+    "DrDoS_NetBIOS": 81672,
+    "DrDoS_SNMP": 102957,
+    "DrDoS_SSDP": 51883,
+    "DrDoS_UDP": 62809
+  },
+  "steps": [
+    {
+      "name": "empty_flow_rows",
+      "removed": 0
+    },
+    {
+      "name": "invalid_required_metadata",
+      "removed": 0
+    },
+    {
+      "name": "quarantined_conflicting_source_annotations",
+      "removed": 0
+    },
+    {
+      "name": "exact_flow_duplicate",
+      "removed": 0
+    }
+  ],
+  "required_metadata_by_source_file": {
+    "DrDoS_DNS.csv": {
+      "nonempty_rows": 101659,
+      "valid_rows": 101659
+    },
+    "DrDoS_LDAP.csv": {
+      "nonempty_rows": 43428,
+      "valid_rows": 43428
+    },
+    "DrDoS_MSSQL.csv": {
+      "nonempty_rows": 90426,
+      "valid_rows": 90426
+    },
+    "DrDoS_NTP.csv": {
+      "nonempty_rows": 24340,
+      "valid_rows": 24340
+    },
+    "DrDoS_NetBIOS.csv": {
+      "nonempty_rows": 81703,
+      "valid_rows": 81703
+    },
+    "DrDoS_SNMP.csv": {
+      "nonempty_rows": 102986,
+      "valid_rows": 102986
+    },
+    "DrDoS_SSDP.csv": {
+      "nonempty_rows": 51902,
+      "valid_rows": 51902
+    },
+    "DrDoS_UDP.csv": {
+      "nonempty_rows": 62858,
+      "valid_rows": 62858
+    }
+  },
+  "numeric_feature_invalid_counts": {
+    "flow_duration": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "total_fwd_packets": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "total_backward_packets": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "total_length_of_fwd_packets": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "total_length_of_bwd_packets": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "fwd_packet_length_max": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "fwd_packet_length_min": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "fwd_packet_length_mean": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "fwd_packet_length_std": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "bwd_packet_length_max": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "bwd_packet_length_min": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "bwd_packet_length_mean": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "bwd_packet_length_std": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "flow_bytes_s": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 11094,
+      "negative_sentinel_or_invalid": 0
+    },
+    "flow_packets_s": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 11094,
+      "negative_sentinel_or_invalid": 0
+    },
+    "flow_iat_mean": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "flow_iat_std": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "flow_iat_max": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "flow_iat_min": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "fwd_iat_total": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "fwd_iat_mean": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "fwd_iat_std": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "fwd_iat_max": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "fwd_iat_min": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "bwd_iat_total": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "bwd_iat_mean": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "bwd_iat_std": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "bwd_iat_max": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "bwd_iat_min": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "fwd_psh_flags": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "bwd_psh_flags": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "fwd_urg_flags": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "bwd_urg_flags": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "fwd_header_length": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 99624
+    },
+    "bwd_header_length": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 2
+    },
+    "fwd_packets_s": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "bwd_packets_s": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "min_packet_length": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "max_packet_length": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "packet_length_mean": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "packet_length_std": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "packet_length_variance": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "fin_flag_count": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "syn_flag_count": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "rst_flag_count": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "psh_flag_count": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "ack_flag_count": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "urg_flag_count": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "cwe_flag_count": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "ece_flag_count": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "down_up_ratio": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "average_packet_size": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "avg_fwd_segment_size": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "avg_bwd_segment_size": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "fwd_avg_bytes_bulk": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "fwd_avg_packets_bulk": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "fwd_avg_bulk_rate": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "bwd_avg_bytes_bulk": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "bwd_avg_packets_bulk": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "bwd_avg_bulk_rate": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "subflow_fwd_packets": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "subflow_fwd_bytes": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "subflow_bwd_packets": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "subflow_bwd_bytes": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "init_win_bytes_forward": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 558797
+    },
+    "init_win_bytes_backward": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 558897
+    },
+    "act_data_pkt_fwd": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "min_seg_size_forward": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 99976
+    },
+    "active_mean": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "active_std": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "active_max": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "active_min": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "idle_mean": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "idle_std": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "idle_max": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "idle_min": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    }
+  },
+  "annotation_conflicts": {
+    "groups": 0,
+    "rows": 0,
+    "class_counts": {},
+    "policy": "error",
+    "interpretation": "Different annotations for identical recorded predictors are observational ambiguity; source labeling error is not established without packet-level provenance",
+    "rule": "error: stop; quarantine: exclude whole group; retain_grouped: retain each native annotation and keep equivalent inputs in one partition"
+  },
+  "ignored_columns": [
+    "capture_id",
+    "destination_port",
+    "flow_id",
+    "fwd_header_length_1",
+    "inbound",
+    "simillarhttp",
+    "source_file",
+    "source_port",
+    "source_row",
+    "unnamed_0"
+  ],
+  "clean_rows": 559302,
+  "cleaned_class_counts": {
+    "BENIGN": 513,
+    "DrDoS_DNS": 101601,
+    "DrDoS_LDAP": 43393,
+    "DrDoS_MSSQL": 90391,
+    "DrDoS_NTP": 24083,
+    "DrDoS_NetBIOS": 81672,
+    "DrDoS_SNMP": 102957,
+    "DrDoS_SSDP": 51883,
+    "DrDoS_UDP": 62809
+  },
+  "feature_names": [
+    "flow_duration",
+    "total_fwd_packets",
+    "total_backward_packets",
+    "total_length_of_fwd_packets",
+    "total_length_of_bwd_packets",
+    "fwd_packet_length_max",
+    "fwd_packet_length_min",
+    "fwd_packet_length_mean",
+    "fwd_packet_length_std",
+    "bwd_packet_length_max",
+    "bwd_packet_length_min",
+    "bwd_packet_length_mean",
+    "bwd_packet_length_std",
+    "flow_bytes_s",
+    "flow_packets_s",
+    "flow_iat_mean",
+    "flow_iat_std",
+    "flow_iat_max",
+    "flow_iat_min",
+    "fwd_iat_total",
+    "fwd_iat_mean",
+    "fwd_iat_std",
+    "fwd_iat_max",
+    "fwd_iat_min",
+    "bwd_iat_total",
+    "bwd_iat_mean",
+    "bwd_iat_std",
+    "bwd_iat_max",
+    "bwd_iat_min",
+    "fwd_psh_flags",
+    "bwd_psh_flags",
+    "fwd_urg_flags",
+    "bwd_urg_flags",
+    "fwd_header_length",
+    "bwd_header_length",
+    "fwd_packets_s",
+    "bwd_packets_s",
+    "min_packet_length",
+    "max_packet_length",
+    "packet_length_mean",
+    "packet_length_std",
+    "packet_length_variance",
+    "fin_flag_count",
+    "syn_flag_count",
+    "rst_flag_count",
+    "psh_flag_count",
+    "ack_flag_count",
+    "urg_flag_count",
+    "cwe_flag_count",
+    "ece_flag_count",
+    "down_up_ratio",
+    "average_packet_size",
+    "avg_fwd_segment_size",
+    "avg_bwd_segment_size",
+    "fwd_avg_bytes_bulk",
+    "fwd_avg_packets_bulk",
+    "fwd_avg_bulk_rate",
+    "bwd_avg_bytes_bulk",
+    "bwd_avg_packets_bulk",
+    "bwd_avg_bulk_rate",
+    "subflow_fwd_packets",
+    "subflow_fwd_bytes",
+    "subflow_bwd_packets",
+    "subflow_bwd_bytes",
+    "init_win_bytes_forward",
+    "init_win_bytes_backward",
+    "act_data_pkt_fwd",
+    "min_seg_size_forward",
+    "active_mean",
+    "active_std",
+    "active_max",
+    "active_min",
+    "idle_mean",
+    "idle_std",
+    "idle_max",
+    "idle_min"
+  ]
+}

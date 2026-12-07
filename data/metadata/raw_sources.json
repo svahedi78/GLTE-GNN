@@ -1,0 +1,90 @@
+{
+  "cicddos": [
+    {
+      "ordinal": 0,
+      "filename": "DrDoS_DNS.csv",
+      "sha256": "eee1a2cf10be29129f00930e250236c237b97d2941e8cea766006db82047df83",
+      "raw_rows": 5074413,
+      "schema": "cic"
+    },
+    {
+      "ordinal": 1,
+      "filename": "DrDoS_LDAP.csv",
+      "sha256": "fbc836bfb01d9eb5f5a2b4aae3428d7c17f449ede5466273249a9ce6095338b0",
+      "raw_rows": 2181542,
+      "schema": "cic"
+    },
+    {
+      "ordinal": 2,
+      "filename": "DrDoS_MSSQL.csv",
+      "sha256": "534ebd8bb98a571b6e0a65a65091cb22b09156fa4db82e5752a92df02ea5402b",
+      "raw_rows": 4524498,
+      "schema": "cic"
+    },
+    {
+      "ordinal": 3,
+      "filename": "DrDoS_NTP.csv",
+      "sha256": "b4ae33b2a22975f2c4c8b0e2bfc501fee38dae274dca37d4b01010de059c9c2c",
+      "raw_rows": 1217007,
+      "schema": "cic"
+    },
+    {
+      "ordinal": 4,
+      "filename": "DrDoS_NetBIOS.csv",
+      "sha256": "b0dbf6d712a021380cade45f753531a5860d0bfd4d338b4013ea5566d968329e",
+      "raw_rows": 4094986,
+      "schema": "cic"
+    },
+    {
+      "ordinal": 5,
+      "filename": "DrDoS_SNMP.csv",
+      "sha256": "a74a411a37fbb1a4d4acd20bb8a7e93714992e34d9fb08b3b2c5e1795c867eb7",
+      "raw_rows": 5161377,
+      "schema": "cic"
+    },
+    {
+      "ordinal": 6,
+      "filename": "DrDoS_SSDP.csv",
+      "sha256": "0bc1a2bb6dbef3851b7a2177ef74bd801dcf592b69ef5bbe5044821e695423c1",
+      "raw_rows": 2611374,
+      "schema": "cic"
+    },
+    {
+      "ordinal": 7,
+      "filename": "DrDoS_UDP.csv",
+      "sha256": "85c54bf54f987586e1d8da14b76d1167baa4636755cae24e648067e5242d679a",
+      "raw_rows": 3136802,
+      "schema": "cic"
+    }
+  ],
+  "unsw": [
+    {
+      "ordinal": 0,
+      "filename": "UNSW-NB15_1.csv",
+      "sha256": "7d851bbeabd27894ce39c8e78835c73341fc946652fb7743b9eff193b55eb511",
+      "raw_rows": 700001,
+      "schema": "unsw_raw49"
+    },
+    {
+      "ordinal": 1,
+      "filename": "UNSW-NB15_2.csv",
+      "sha256": "6130ad02873cc6069ae695cf2844f2e8c2e9a9a1b7532dd82ab8f202757cacf8",
+      "raw_rows": 700001,
+      "schema": "unsw_raw49"
+    },
+    {
+      "ordinal": 2,
+      "filename": "UNSW-NB15_3.csv",
+      "sha256": "ae990a96c3dfcd425ce2801aadb1727a34d5e0ae6d8215dbcdae60dedfaef640",
+      "raw_rows": 700001,
+      "schema": "unsw_raw49"
+    },
+    {
+      "ordinal": 3,
+      "filename": "UNSW-NB15_4.csv",
+      "sha256": "cdf563692d51d405541dd659ddcdad9fa01f001f05fe9fc4b67f00ca12fbc96a",
+      "raw_rows": 440044,
+      "schema": "unsw_raw49"
+    }
+  ]
+}

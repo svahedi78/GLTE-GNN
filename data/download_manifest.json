@@ -1,0 +1,73 @@
+{
+  "files": [
+    {
+      "url": "https://huggingface.co/datasets/baalajimaestro/CICDDoS2019/resolve/1b3677ee26ba69caa5a9c1ba91cc75cec7ad976e/01-12/DrDoS_NTP.csv",
+      "path": "data/raw/cicddos/DrDoS_NTP.csv",
+      "sha256": "b4ae33b2a22975f2c4c8b0e2bfc501fee38dae274dca37d4b01010de059c9c2c",
+      "bytes": 645008606,
+      "dataset": "cicddos"
+    },
+    {
+      "url": "https://huggingface.co/datasets/baalajimaestro/CICDDoS2019/resolve/1b3677ee26ba69caa5a9c1ba91cc75cec7ad976e/01-12/DrDoS_LDAP.csv",
+      "path": "data/raw/cicddos/DrDoS_LDAP.csv",
+      "sha256": "fbc836bfb01d9eb5f5a2b4aae3428d7c17f449ede5466273249a9ce6095338b0",
+      "bytes": 917302277,
+      "dataset": "cicddos"
+    },
+    {
+      "url": "https://huggingface.co/datasets/baalajimaestro/CICDDoS2019/resolve/1b3677ee26ba69caa5a9c1ba91cc75cec7ad976e/01-12/DrDoS_SSDP.csv",
+      "path": "data/raw/cicddos/DrDoS_SSDP.csv",
+      "sha256": "0bc1a2bb6dbef3851b7a2177ef74bd801dcf592b69ef5bbe5044821e695423c1",
+      "bytes": 1252686219,
+      "dataset": "cicddos"
+    },
+    {
+      "url": "https://huggingface.co/datasets/baalajimaestro/CICDDoS2019/resolve/1b3677ee26ba69caa5a9c1ba91cc75cec7ad976e/01-12/DrDoS_UDP.csv",
+      "path": "data/raw/cicddos/DrDoS_UDP.csv",
+      "sha256": "85c54bf54f987586e1d8da14b76d1167baa4636755cae24e648067e5242d679a",
+      "bytes": 1506039371,
+      "dataset": "cicddos"
+    },
+    {
+      "url": "https://huggingface.co/datasets/baalajimaestro/CICDDoS2019/resolve/1b3677ee26ba69caa5a9c1ba91cc75cec7ad976e/01-12/DrDoS_NetBIOS.csv",
+      "path": "data/raw/cicddos/DrDoS_NetBIOS.csv",
+      "sha256": "b0dbf6d712a021380cade45f753531a5860d0bfd4d338b4013ea5566d968329e",
+      "bytes": 1697479829,
+      "dataset": "cicddos"
+    },
+    {
+      "url": "https://huggingface.co/datasets/baalajimaestro/CICDDoS2019/resolve/1b3677ee26ba69caa5a9c1ba91cc75cec7ad976e/01-12/DrDoS_MSSQL.csv",
+      "path": "data/raw/cicddos/DrDoS_MSSQL.csv",
+      "sha256": "534ebd8bb98a571b6e0a65a65091cb22b09156fa4db82e5752a92df02ea5402b",
+      "bytes": 1889181756,
+      "dataset": "cicddos"
+    },
+    {
+      "url": "https://huggingface.co/datasets/baalajimaestro/CICDDoS2019/resolve/1b3677ee26ba69caa5a9c1ba91cc75cec7ad976e/01-12/DrDoS_DNS.csv",
+      "path": "data/raw/cicddos/DrDoS_DNS.csv",
+      "sha256": "eee1a2cf10be29129f00930e250236c237b97d2941e8cea766006db82047df83",
+      "bytes": 2133307948,
+      "dataset": "cicddos"
+    },
+    {
+      "url": "https://huggingface.co/datasets/baalajimaestro/CICDDoS2019/resolve/1b3677ee26ba69caa5a9c1ba91cc75cec7ad976e/01-12/DrDoS_SNMP.csv",
+      "path": "data/raw/cicddos/DrDoS_SNMP.csv",
+      "sha256": "a74a411a37fbb1a4d4acd20bb8a7e93714992e34d9fb08b3b2c5e1795c867eb7",
+      "bytes": 2172579815,
+      "dataset": "cicddos"
+    },
+    {
+      "url": "https://api.kaggle.com/v1/datasets/download/mrwellsdavid/unsw-nb15?datasetVersionNumber=1",
+      "path": "data/archives/UNSW-NB15.zip",
+      "bytes": 156257637,
+      "sha256": "d923de23e2378ff9e750f37d38fa60828eda33d8a1bd481a752f64930bc4cec6",
+      "user_agent": "kaggle-api/v1.7.4",
+      "dataset": "unsw"
+    }
+  ],
+  "original_pages": {
+    "cicddos": "https://www.unb.ca/cic/datasets/ddos-2019.html",
+    "unsw": "https://research.unsw.edu.au/projects/unsw-nb15-dataset"
+  },
+  "mirrors_are_pinned_not_publisher_certified": true
+}

@@ -1,0 +1,254 @@
+{
+  "input_rows": 253875,
+  "raw_class_counts": {
+    "Analysis": 279,
+    "BENIGN": 221785,
+    "Backdoor": 247,
+    "DoS": 1650,
+    "Exploits": 4459,
+    "Fuzzers": 2476,
+    "Generic": 21494,
+    "Reconnaissance": 1314,
+    "Shellcode": 155,
+    "Worms": 16
+  },
+  "steps": [
+    {
+      "name": "empty_flow_rows",
+      "removed": 0
+    },
+    {
+      "name": "invalid_required_metadata",
+      "removed": 0
+    },
+    {
+      "name": "quarantined_conflicting_source_annotations",
+      "removed": 0
+    },
+    {
+      "name": "exact_flow_duplicate",
+      "removed": 21145
+    }
+  ],
+  "required_metadata_by_source_file": {
+    "UNSW-NB15_1.csv": {
+      "nonempty_rows": 70108,
+      "valid_rows": 70108
+    },
+    "UNSW-NB15_2.csv": {
+      "nonempty_rows": 69941,
+      "valid_rows": 69941
+    },
+    "UNSW-NB15_3.csv": {
+      "nonempty_rows": 70175,
+      "valid_rows": 70175
+    },
+    "UNSW-NB15_4.csv": {
+      "nonempty_rows": 43651,
+      "valid_rows": 43651
+    }
+  },
+  "numeric_feature_invalid_counts": {
+    "flow_duration": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "unsw_sbytes": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "unsw_dbytes": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "unsw_sttl": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "unsw_dttl": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "unsw_sloss": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "unsw_dloss": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "unsw_sload": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "unsw_dload": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "unsw_spkts": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "unsw_dpkts": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "unsw_swin": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "unsw_dwin": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "unsw_smeansz": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "unsw_dmeansz": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "unsw_trans_depth": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "unsw_res_bdy_len": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "unsw_sjit": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "unsw_djit": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "unsw_sintpkt": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "unsw_dintpkt": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "unsw_tcprtt": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "unsw_synack": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    },
+    "unsw_ackdat": {
+      "missing_or_nonnumeric": 0,
+      "infinite": 0,
+      "negative_sentinel_or_invalid": 0
+    }
+  },
+  "port_metadata_quality": {
+    "source_port": {
+      "unavailable": 0,
+      "hexadecimal": 0,
+      "non_transport_or_invalid": 0
+    },
+    "destination_port": {
+      "unavailable": 0,
+      "hexadecimal": 25,
+      "non_transport_or_invalid": 0
+    }
+  },
+  "deduplication_identity": "All 47 non-annotation raw UNSW fields; omitted context counters serve record identity only, never model features or historical descriptors",
+  "annotation_conflicts": {
+    "groups": 994,
+    "rows": 3055,
+    "class_counts": {
+      "Analysis": 169,
+      "Backdoor": 175,
+      "DoS": 973,
+      "Exploits": 1181,
+      "Fuzzers": 219,
+      "Generic": 163,
+      "Reconnaissance": 175
+    },
+    "policy": "retain_grouped",
+    "interpretation": "Different annotations for identical recorded predictors are observational ambiguity; source labeling error is not established without packet-level provenance",
+    "rule": "error: stop; quarantine: exclude whole group; retain_grouped: retain each native annotation and keep equivalent inputs in one partition"
+  },
+  "ignored_columns": [
+    "capture_id",
+    "destination_port",
+    "protocol_identity",
+    "raw_record_identity",
+    "raw_start_unix_seconds",
+    "source_attack_category",
+    "source_binary_annotation",
+    "source_file",
+    "source_port",
+    "source_row",
+    "source_schema"
+  ],
+  "clean_rows": 232730,
+  "cleaned_class_counts": {
+    "Analysis": 273,
+    "BENIGN": 210902,
+    "Backdoor": 246,
+    "DoS": 1321,
+    "Exploits": 3888,
+    "Fuzzers": 2445,
+    "Generic": 12174,
+    "Reconnaissance": 1310,
+    "Shellcode": 155,
+    "Worms": 16
+  },
+  "feature_names": [
+    "flow_duration",
+    "unsw_sbytes",
+    "unsw_dbytes",
+    "unsw_sttl",
+    "unsw_dttl",
+    "unsw_sloss",
+    "unsw_dloss",
+    "unsw_sload",
+    "unsw_dload",
+    "unsw_spkts",
+    "unsw_dpkts",
+    "unsw_swin",
+    "unsw_dwin",
+    "unsw_smeansz",
+    "unsw_dmeansz",
+    "unsw_trans_depth",
+    "unsw_res_bdy_len",
+    "unsw_sjit",
+    "unsw_djit",
+    "unsw_sintpkt",
+    "unsw_dintpkt",
+    "unsw_tcprtt",
+    "unsw_synack",
+    "unsw_ackdat"
+  ]
+}

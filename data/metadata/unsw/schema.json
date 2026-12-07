@@ -1,0 +1,158 @@
+{
+  "dataset": "unsw",
+  "classes": [
+    "BENIGN",
+    "Analysis",
+    "Backdoor",
+    "DoS",
+    "Exploits",
+    "Fuzzers",
+    "Generic",
+    "Reconnaissance",
+    "Shellcode",
+    "Worms"
+  ],
+  "feature_names": [
+    "flow_duration",
+    "unsw_sbytes",
+    "unsw_dbytes",
+    "unsw_sttl",
+    "unsw_dttl",
+    "unsw_sloss",
+    "unsw_dloss",
+    "unsw_sload",
+    "unsw_dload",
+    "unsw_spkts",
+    "unsw_dpkts",
+    "unsw_swin",
+    "unsw_dwin",
+    "unsw_smeansz",
+    "unsw_dmeansz",
+    "unsw_trans_depth",
+    "unsw_res_bdy_len",
+    "unsw_sjit",
+    "unsw_djit",
+    "unsw_sintpkt",
+    "unsw_dintpkt",
+    "unsw_tcprtt",
+    "unsw_synack",
+    "unsw_ackdat",
+    "protocol_0",
+    "protocol_1",
+    "protocol_6",
+    "protocol_17",
+    "protocol_other"
+  ],
+  "families": {
+    "timing": [
+      0,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+    ],
+    "volume_length_rate": [
+      1,
+      2,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      13,
+      14,
+      16
+    ],
+    "transport": [
+      3,
+      4,
+      11,
+      12
+    ],
+    "application_count": [
+      15
+    ],
+    "protocol": [
+      24,
+      25,
+      26,
+      27,
+      28
+    ]
+  },
+  "uncertainty_seconds": 1.0,
+  "sources": [
+    {
+      "ordinal": 0,
+      "filename": "UNSW-NB15_1.csv",
+      "sha256": "7d851bbeabd27894ce39c8e78835c73341fc946652fb7743b9eff193b55eb511",
+      "raw_rows": 700001,
+      "schema": "unsw_raw49"
+    },
+    {
+      "ordinal": 1,
+      "filename": "UNSW-NB15_2.csv",
+      "sha256": "6130ad02873cc6069ae695cf2844f2e8c2e9a9a1b7532dd82ab8f202757cacf8",
+      "raw_rows": 700001,
+      "schema": "unsw_raw49"
+    },
+    {
+      "ordinal": 2,
+      "filename": "UNSW-NB15_3.csv",
+      "sha256": "ae990a96c3dfcd425ce2801aadb1727a34d5e0ae6d8215dbcdae60dedfaef640",
+      "raw_rows": 700001,
+      "schema": "unsw_raw49"
+    },
+    {
+      "ordinal": 3,
+      "filename": "UNSW-NB15_4.csv",
+      "sha256": "cdf563692d51d405541dd659ddcdad9fa01f001f05fe9fc4b67f00ca12fbc96a",
+      "raw_rows": 440044,
+      "schema": "unsw_raw49"
+    }
+  ],
+  "expected_array_sha256": {
+    "train": {
+      "x": "bf3b89d21c06d3d415f6c3b5979e24a1cbcf54b7462fd76ad9fda0d8a521a176",
+      "y": "b266ef2e3ce6acfb0343502e7966b24f04278559319424d2a8dfa05eef80f840",
+      "times": "05fe7d0317c0974c34ee7e7ad63b32355597a1fde25bdeccdf4574084674c070",
+      "start": "5c4c8d775128006e28cf62ea34bf8a0203dc62be5066bbae7ebb246cc451f883",
+      "src": "c1cc19579c69e3ec9473d95bb293a6901da90518ee776aa36ddf67e297e05b25",
+      "dst": "15c4e870122a3a5d1fe45e035942949b801b2768f21b7b524b2a5c154bb736f5",
+      "capture": "57455a52a1fe0ffb3880c019f90253535c5fe0dd5ec2cdd0bff2bb5d8ad96ebf",
+      "ids": "51609e3aa93e873d9dac3f0850ec81ae97bae33968ad5d069cddc0228925f624",
+      "observed": "d30ba8c88fde059f3099e69a809ee125aadb113dc5003ef323afbcd4ed1f007e",
+      "protocol": "befb915117c6d87fb499d5cbc9ab7702628a8302398563762e15012222a63eeb"
+    },
+    "validation": {
+      "x": "976d46df5224ef94aba37a40c9dacfa8edbab3299ee1a95a1637aacc5fb1511e",
+      "y": "8333353b5b97951264486d29bda53a9cb811fed6fb6618f0fec9066aa83e7af4",
+      "times": "ffb4577b121fb3819edafc0c065504bb1a5657934b21428d1cab4f496975a26d",
+      "start": "a4355543b5f5109e662b79d1c47d1f96327fd804c25fc06793ff2c82c5512107",
+      "src": "e1df6d6365b6759d0c3aee8e6a7bc6eca5043c5a300b265bdc309fd4f5965731",
+      "dst": "209b92ee83472592265b317bb0888d271e3487c703e34e0424d14fbdddb8fab4",
+      "capture": "95c393e5a892e3645d413c6d485a4db6c42084883e9cd34d1b751b6ee199e568",
+      "ids": "75e3ba6847a8ec1c3fd5c212f755f115f7904024e73ba76818717c4800f6445b",
+      "observed": "a37f904c02480e0b19a0cfe17472e8c5217ef7c02da97568eaf5f44af3fb8e55",
+      "protocol": "d597920af578d60ec7cfe0414cd6237e8e91a0fc79dc74f37dd1e480556c1d24"
+    },
+    "test": {
+      "x": "bc0c2a39a698347a3ded3ff92b4bf040a3a408ee5c3e5c48bb6a0407d497ee2a",
+      "y": "49e807fc930119c4a67a0d38554534a87a29abc93e11d677261e34b35ab708b2",
+      "times": "7cbdb2f5a2c3e17597870f95d136689269cc73cd84b200c86a5d8fe41d7eb32e",
+      "start": "349a2bd50e5bd4cdd82daa0fdf6fb22a59a9b61a87f30d3deb1f79cec3b3eb7e",
+      "src": "56916cae58b714bad145506370f07a695024976d4a8b08d0be3e88dd25c7dffb",
+      "dst": "74e580def251bbb1647c511ace3211146ca7ad26685955271c7cccc783fd9170",
+      "capture": "7db057bb82a3cb03a27d3a9a02a91b494926ec309558f6d459f9bfb387d81a18",
+      "ids": "8596dd8b216598a4a1baf85c17be0acf07700c56e3aa59531a3501d714ed4f0d",
+      "observed": "3adee2b364116a684efd3246c2f95d2b4dcd2a3b26ce6f6ff700dd247635acf4",
+      "protocol": "a662fa03373a37854f2a1419407a1665478ee8a2da3fec3ca16239e707cf4120"
+    }
+  },
+  "transform_source_sha256": "5c66655a0ea17b89e8a49227a8b85c8ef5e754483933965010112d79bb4e3fe1",
+  "assignment_source_sha256": "bf895c4cda95623d854970da25fcf0ace8eba5d9100425523186535ae945e57e"
+}

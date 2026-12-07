@@ -1,0 +1,76 @@
+{
+  "protocol": "frozen_feature_family_roles_offline_multiclass",
+  "frozen_roles": {
+    "manifest_path": "data/metadata/cicddos/frozen_roles/manifest.json",
+    "manifest_sha256": "eb8610d40628574d74eae3f4170f5675fb32b455a38dfd352e9433b2f45f961e",
+    "retained_known_rows": 471196,
+    "new_group_rows": 88106,
+    "previously_evaluated_test_rows_retired": 88293,
+    "known_group_roles_changed": 0,
+    "extension_assignment_uses_labels": false
+  },
+  "nominal_train_validation_test": [
+    0.6,
+    0.2,
+    0.2
+  ],
+  "excluded_previously_evaluated_test_rows": 88293,
+  "final_test_scope": "Only new feature families when previously evaluated pilot test groups are retired; original pilot predictions remain development evidence",
+  "temporal_scope": "Within-partition strictly past context; NOT a global forward-time deployment test",
+  "partitions": {
+    "train": {
+      "after": 354343,
+      "fraction": 0.6335450257642562,
+      "class_counts": {
+        "BENIGN": 303,
+        "DrDoS_DNS": 63407,
+        "DrDoS_LDAP": 24073,
+        "DrDoS_MSSQL": 53844,
+        "DrDoS_NTP": 14713,
+        "DrDoS_NetBIOS": 56091,
+        "DrDoS_SNMP": 71169,
+        "DrDoS_SSDP": 31973,
+        "DrDoS_UDP": 38770
+      },
+      "feature_groups": 68163,
+      "min_time": 1543655833.458373,
+      "max_time": 1543669485.9117239
+    },
+    "validation": {
+      "after": 99078,
+      "fraction": 0.17714579958591245,
+      "class_counts": {
+        "BENIGN": 110,
+        "DrDoS_DNS": 23044,
+        "DrDoS_LDAP": 10248,
+        "DrDoS_MSSQL": 19059,
+        "DrDoS_NTP": 4688,
+        "DrDoS_NetBIOS": 14285,
+        "DrDoS_SNMP": 10388,
+        "DrDoS_SSDP": 7758,
+        "DrDoS_UDP": 9498
+      },
+      "feature_groups": 22805,
+      "min_time": 1543655854.354808,
+      "max_time": 1543669485.921436
+    },
+    "test": {
+      "after": 17588,
+      "fraction": 0.031446338471881025,
+      "class_counts": {
+        "BENIGN": 73,
+        "DrDoS_DNS": 1141,
+        "DrDoS_LDAP": 346,
+        "DrDoS_MSSQL": 2791,
+        "DrDoS_NTP": 3447,
+        "DrDoS_NetBIOS": 191,
+        "DrDoS_SNMP": 1246,
+        "DrDoS_SSDP": 3697,
+        "DrDoS_UDP": 4656
+      },
+      "feature_groups": 15559,
+      "min_time": 1543655923.8166199,
+      "max_time": 1543669485.9002697
+    }
+  }
+}
