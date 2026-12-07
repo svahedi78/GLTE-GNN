@@ -1,0 +1,23 @@
+\begin{table*}[tbp]
+\centering
+\caption{Selected model by attack type. Native nine-class precision/recall/F1 on all original CIC test rows; AUROC/AP are one-vs-rest.}
+\label{tab:T05_selected_native_classes}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrrr}
+\toprule
+class & support & precision & recall & f1 & ovr\_auroc & ovr\_average\_precision & false\_positive\_rate \\
+\midrule
+BENIGN & 73 & 0.8353 & 0.9726 & 0.8987 & 0.9998 & 0.9832 & 0.0008 \\
+DrDoS\_DNS & 1141 & 0.8299 & 0.9746 & 0.8964 & 0.9971 & 0.9657 & 0.0139 \\
+DrDoS\_LDAP & 346 & 0.8395 & 0.1965 & 0.3185 & 0.9660 & 0.6188 & 0.0008 \\
+DrDoS\_MSSQL & 2791 & 0.9809 & 0.9377 & 0.9588 & 0.9974 & 0.9896 & 0.0034 \\
+DrDoS\_NTP & 3447 & 0.9862 & 0.9983 & 0.9922 & 0.9999 & 0.9997 & 0.0034 \\
+DrDoS\_NetBIOS & 191 & 0.4727 & 0.7696 & 0.5857 & 0.9812 & 0.6267 & 0.0094 \\
+DrDoS\_SNMP & 1246 & 0.9917 & 0.8628 & 0.9227 & 0.9986 & 0.9831 & 0.0006 \\
+DrDoS\_SSDP & 3697 & 0.5944 & 0.5648 & 0.5792 & 0.8923 & 0.6282 & 0.1026 \\
+DrDoS\_UDP & 4656 & 0.6649 & 0.7165 & 0.6898 & 0.9111 & 0.7190 & 0.1300 \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

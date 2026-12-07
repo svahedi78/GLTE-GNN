@@ -1,0 +1,22 @@
+\begin{table*}[tbp]
+\centering
+\caption{Datasets and actual sample roles. Actual counts replace nominal split percentages. CIC comparators use original TRAIN/validation; the selected extension uses extra fresh development for selection. The fresh blind test remains unscored. UNSW results are supplementary.}
+\label{tab:T01_dataset_roles}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{llrrrr}
+\toprule
+Dataset & Role & Rows & Classes & Flow fields & Initial sampling fraction \\
+\midrule
+cicddos & train & 354343 & 9 & 81 & 0.0200 \\
+cicddos & validation & 99078 & 9 & 81 & 0.0200 \\
+cicddos & test & 17588 & 9 & 81 & 0.0200 \\
+unsw & train & 142136 & 10 & 29 & 0.1000 \\
+unsw & validation & 46207 & 10 & 29 & 0.1000 \\
+unsw & test & 44387 & 10 & 29 & 0.1000 \\
+cicddos & fresh development & 23465 & 9 & 81 & 0.0100 \\
+cicddos & fresh blind\_test (not scored) & 23289 & 9 & 81 & 0.0100 \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

@@ -1,0 +1,30 @@
+\begin{table*}[tbp]
+\centering
+\caption{Training and checkpoint selection. Actual selected epochs and reported fit times; selected method has an auxiliary event fit and reused graph training, detailed in method notes. No fixed low epoch count is called convergence.}
+\label{tab:T03_training_configuration}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrrr}
+\toprule
+Method & Seed & Epochs & Selected epoch & LR & Width & Batch & Fit time (s) \\
+\midrule
+Core GNN & 17 & 9 & 4 & 0.0010 & 32 & 256 & 1786.9638 \\
+Core GNN & 29 & 13 & 8 & 0.0010 & 32 & 256 & 2038.6547 \\
+Core GNN & 43 & 8 & 3 & 0.0010 & 32 & 256 & 1273.6716 \\
+E-GraphSAGE & 17 & 20 & 15 & 0.0010 & 32 & 256 & 1573.5343 \\
+E-GraphSAGE & 29 & 11 & 6 & 0.0010 & 32 & 256 & 788.5050 \\
+E-GraphSAGE & 43 & 14 & 9 & 0.0010 & 32 & 256 & 985.9572 \\
+NE-GConv & 17 & 12 & 7 & 0.0010 & 32 & 256 & 668.1244 \\
+NE-GConv & 29 & 11 & 6 & 0.0010 & 32 & 256 & 628.7005 \\
+NE-GConv & 43 & 11 & 6 & 0.0010 & 32 & 256 & 659.5472 \\
+NEGAT encoder & 17 & 9 & 4 & 0.0030 & 32 & 256 & 807.1125 \\
+NEGAT encoder & 29 & 11 & 6 & 0.0030 & 32 & 256 & 983.6880 \\
+NEGAT encoder & 43 & 15 & 10 & 0.0030 & 32 & 256 & 1333.3577 \\
+E-ResGAT & 17 & 14 & 9 & 0.0010 & 32 & 256 & 851.9041 \\
+E-ResGAT & 29 & 9 & 4 & 0.0010 & 32 & 256 & 485.6015 \\
+E-ResGAT & 43 & 20 & 15 & 0.0010 & 32 & 256 & 1080.5906 \\
+Selected GNN & 17 & 30 & 26 & 0.0010 & 32 & 1024 & 83.9447 \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

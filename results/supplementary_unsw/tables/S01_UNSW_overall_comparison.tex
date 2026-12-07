@@ -1,0 +1,19 @@
+\begin{table*}[tbp]
+\centering
+\caption{UNSW overall comparison. Aggregate native ten-class test results only; three seeds per method. The tested proposal is the core GNN, not the CIC-only type-evidence extension. No UNSW ablation is computed or reported.}
+\label{tab:S01_UNSW_overall_comparison}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrlllll}
+\toprule
+Method & Runs & Accuracy (\%) & Weighted F1 (\%) & Macro F1 (\%) & Micro OvR AUROC & Micro OvR AP \\
+\midrule
+Core spatial–temporal GNN & 3 & 97.05 ± 0.06 & 96.79 ± 0.12 & 35.29 ± 0.87 & 0.9997 ± 0.0000 & 0.9974 ± 0.0000 \\
+E-GraphSAGE (adapted) & 3 & 95.52 ± 0.12 & 94.78 ± 0.15 & 24.88 ± 2.75 & 0.9992 ± 0.0000 & 0.9940 ± 0.0002 \\
+NE-GConv (flow-view) & 3 & 95.17 ± 0.09 & 94.84 ± 0.09 & 26.15 ± 1.21 & 0.9990 ± 0.0000 & 0.9926 ± 0.0003 \\
+NEGAT encoder (supervised) & 3 & 95.59 ± 0.10 & 95.13 ± 0.18 & 28.39 ± 2.41 & 0.9993 ± 0.0000 & 0.9943 ± 0.0001 \\
+E-ResGAT (adapted) & 3 & 96.66 ± 0.06 & 96.38 ± 0.11 & 33.40 ± 1.86 & 0.9994 ± 0.0000 & 0.9960 ± 0.0003 \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

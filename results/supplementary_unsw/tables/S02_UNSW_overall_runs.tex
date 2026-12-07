@@ -1,0 +1,29 @@
+\begin{table*}[tbp]
+\centering
+\caption{UNSW per-seed aggregate metrics. Only aggregate metrics for the five existing main-comparison models; no classwise or ablation results.}
+\label{tab:S02_UNSW_overall_runs}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrr}
+\toprule
+model & seed & accuracy & weighted\_f1 & macro\_f1 & micro\_ovr\_auroc & micro\_ovr\_average\_precision \\
+\midrule
+Core GNN & 17 & 0.9700 & 0.9666 & 0.3535 & 0.9997 & 0.9974 \\
+Core GNN & 29 & 0.9705 & 0.9681 & 0.3438 & 0.9997 & 0.9974 \\
+Core GNN & 43 & 0.9712 & 0.9690 & 0.3612 & 0.9997 & 0.9974 \\
+E-GraphSAGE & 17 & 0.9555 & 0.9468 & 0.2240 & 0.9992 & 0.9938 \\
+E-GraphSAGE & 29 & 0.9538 & 0.9471 & 0.2440 & 0.9992 & 0.9940 \\
+E-GraphSAGE & 43 & 0.9562 & 0.9495 & 0.2784 & 0.9992 & 0.9942 \\
+NE-GConv & 17 & 0.9512 & 0.9488 & 0.2695 & 0.9990 & 0.9923 \\
+NE-GConv & 29 & 0.9512 & 0.9490 & 0.2676 & 0.9990 & 0.9926 \\
+NE-GConv & 43 & 0.9528 & 0.9474 & 0.2476 & 0.9990 & 0.9929 \\
+NEGAT encoder & 17 & 0.9551 & 0.9498 & 0.2714 & 0.9992 & 0.9942 \\
+NEGAT encoder & 29 & 0.9570 & 0.9507 & 0.2685 & 0.9993 & 0.9944 \\
+NEGAT encoder & 43 & 0.9557 & 0.9533 & 0.3117 & 0.9993 & 0.9943 \\
+E-ResGAT & 17 & 0.9665 & 0.9642 & 0.3356 & 0.9994 & 0.9960 \\
+E-ResGAT & 29 & 0.9661 & 0.9626 & 0.3147 & 0.9994 & 0.9957 \\
+E-ResGAT & 43 & 0.9672 & 0.9646 & 0.3518 & 0.9995 & 0.9962 \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

@@ -1,0 +1,19 @@
+\begin{table*}[tbp]
+\centering
+\caption{Native nine-class comparison. Selected GNN: one development run, no seed SD. Published graph adaptations: mean ± sample SD across seeds17/29/43. Same frozen test queries and flow inputs; selected method received additional fresh development data and a larger tuning budget.}
+\label{tab:T04_main_comparison}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrlllll}
+\toprule
+Method & Runs & Accuracy (\%) & Weighted F1 (\%) & Macro F1 (\%) & Micro OvR AUROC & Micro OvR AP \\
+\midrule
+Type-evidence GNN (selected) & 1 & 79.34 & 79.08 & 76.02 & 0.9849 & 0.8982 \\
+E-GraphSAGE (adapted) & 3 & 69.25 ± 1.06 & 64.03 ± 3.77 & 63.83 ± 4.30 & 0.9696 ± 0.0024 & 0.8125 ± 0.0087 \\
+NE-GConv (flow-view) & 3 & 67.94 ± 1.02 & 60.12 ± 1.28 & 56.00 ± 7.46 & 0.9599 ± 0.0050 & 0.7647 ± 0.0119 \\
+NEGAT encoder (supervised) & 3 & 65.02 ± 2.26 & 62.54 ± 3.06 & 63.50 ± 4.21 & 0.9279 ± 0.0554 & 0.7268 ± 0.0733 \\
+E-ResGAT (adapted) & 3 & 64.96 ± 2.71 & 62.54 ± 3.56 & 65.43 ± 0.53 & 0.9531 ± 0.0249 & 0.7487 ± 0.0730 \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

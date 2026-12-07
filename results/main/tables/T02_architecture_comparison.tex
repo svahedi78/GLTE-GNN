@@ -1,0 +1,18 @@
+\begin{table*}[tbp]
+\centering
+\caption{Operator and architecture comparison. Published source links and explicit adaptation limits; no imported original-paper scores.}
+\label{tab:T02_architecture_comparison}
+\small
+\begin{tabularx}{\linewidth}{l*{5}{>{\raggedright\arraybackslash}X}}
+\toprule
+Method & Graph & Messages & Attention & Readout & Scope \\
+\midrule
+Selected GNN & Anonymous incidence + temporal DAG + learned type evidence & Same two spatial updates and two temporal layers & Spatial, temporal, cross-view (4 heads) & Native graph logits plus 198 → 128 → 128 → 9 evidence residual & Single development run; selected graph equals seed29 parent; no full-extension UNSW or retrained-extension ablation \\
+Core GNN & Anonymous host–event incidence + event DAG & Two host updates / two event-DAG rounds & Spatial + temporal + cross-view attention & Query residual + three graph-view tokens & Proposed combination; novelty not established \\
+E-GraphSAGE & Host communication multigraph & Two mean edge-featured neighbor layers & None in message aggregation & Concatenated query endpoint states & Matched bounded prefix / cleaning / width / native output \\
+NE-GConv & Host communication multigraph & Two multiplicative neighbor–edge convolutions & — & Endpoint states summed across depths & Substantive flow-view, node-input and projection changes; not exact packet/RFE reproduction \\
+NEGAT encoder & Host communication multigraph & Edge-conditioned incoming GAT; averaged heads & Additive edge-conditioned attention & Query endpoint readout & Published NEGAT encoder only; objective and prefix adapted \\
+E-ResGAT & Line graph with one node per observed flow & Two residual GAT stages & Multihead then single-head additive GAT & Original-flow feature residual & Same bounded observed prefix; dense masked implementation of same operator \\
+\bottomrule
+\end{tabularx}
+\end{table*}

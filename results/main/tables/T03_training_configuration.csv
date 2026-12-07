@@ -1,0 +1,17 @@
+dataset,model,seed,epochs,selected_epoch,learning_rate,width,heads,dropout,batch,seconds_including_selection,scope
+cicddos,proposed_v1,17,9,4,0.001,32,4,0.1,256,1786.963795769003,Published/core main fit; pretraining separately recorded
+cicddos,proposed_v1,29,13,8,0.001,32,4,0.1,256,2038.654710746996,Published/core main fit; pretraining separately recorded
+cicddos,proposed_v1,43,8,3,0.001,32,4,0.1,256,1273.6715687910037,Published/core main fit; pretraining separately recorded
+cicddos,egraphsage_adapted,17,20,15,0.001,32,4,0.1,256,1573.5343383580002,Published/core main fit; pretraining separately recorded
+cicddos,egraphsage_adapted,29,11,6,0.001,32,4,0.1,256,788.5049977499984,Published/core main fit; pretraining separately recorded
+cicddos,egraphsage_adapted,43,14,9,0.001,32,4,0.1,256,985.9572100590012,Published/core main fit; pretraining separately recorded
+cicddos,ne_gconv_flowview_adapted,17,12,7,0.001,32,4,0.1,256,668.1243838810005,Published/core main fit; pretraining separately recorded
+cicddos,ne_gconv_flowview_adapted,29,11,6,0.001,32,4,0.1,256,628.7004642070024,Published/core main fit; pretraining separately recorded
+cicddos,ne_gconv_flowview_adapted,43,11,6,0.001,32,4,0.1,256,659.5472289499994,Published/core main fit; pretraining separately recorded
+cicddos,negat_supervised_adapted,17,9,4,0.003,32,4,0.1,256,807.1125195600034,Published/core main fit; pretraining separately recorded
+cicddos,negat_supervised_adapted,29,11,6,0.003,32,4,0.1,256,983.6879703200029,Published/core main fit; pretraining separately recorded
+cicddos,negat_supervised_adapted,43,15,10,0.003,32,4,0.1,256,1333.3577382150033,Published/core main fit; pretraining separately recorded
+cicddos,eresgat_adapted,17,14,9,0.001,32,4,0.1,256,851.9040602879977,Published/core main fit; pretraining separately recorded
+cicddos,eresgat_adapted,29,9,4,0.001,32,4,0.1,256,485.6015147680009,Published/core main fit; pretraining separately recorded
+cicddos,eresgat_adapted,43,20,15,0.001,32,4,0.1,256,1080.5906353059981,Published/core main fit; pretraining separately recorded
+cicddos,selected_gnn,17,30,26,0.001,32,4,0.1,1024,83.94465353200212,Residual readout fit; frozen TRAIN graph/event encoders

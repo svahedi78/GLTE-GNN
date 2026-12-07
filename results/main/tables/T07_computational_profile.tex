@@ -1,0 +1,19 @@
+\begin{table*}[tbp]
+\centering
+\caption{Measured computational profile. Same machine, seed17 baseline representatives and selected singleton. Forward versus cached/fresh graph pipelines are distinct; raw CSV parsing excluded. RSS is process-lifetime high water, not isolated model memory. Unmeasured/OOM cells remain missing. Hardware: Intel(R) Core(TM) i7-8550U CPU @ 1.80GHz; NVIDIA GeForce 930MX, 4038 MiB VRAM; 11.56 GiB RAM; 2 Torch CPU threads.}
+\label{tab:T07_computational_profile}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrrrrr}
+\toprule
+Method & Params (k) & CPU fwd (ms) & CPU cached (ms) & CPU fresh (ms) & GPU fwd (ms) & GPU cached (ms) & GPU peak (MiB) & Process RSS (MiB) \\
+\midrule
+Selected GNN & 298.3840 & 179.5270 & 183.2501 & 189.8522 & 83.9984 & 105.0836 & 146.4751 & 1316.7812 \\
+E-GraphSAGE & 15.1770 & 13.7362 & 19.1392 & 94.8906 & 8.7445 & 21.1187 & 72.5464 & 1572.2383 \\
+NE-GConv & 7.9450 & 7.2567 & 13.7773 & 86.5777 & 6.4329 & 18.4326 & 64.1021 & 1572.2383 \\
+NEGAT encoder & 94.5370 & 53.4462 & 61.8371 & 137.5725 & 25.5767 & 36.2148 & 83.0586 & 1572.2383 \\
+E-ResGAT & 7.4260 & 16.8774 & 25.9150 & 114.4380 & 8.6282 & 20.8371 & 73.7168 & 1572.2383 \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

@@ -1,0 +1,25 @@
+\begin{table*}[tbp]
+\centering
+\caption{Core GNN component ablations. CIC only; separately retrained core GNN variants at seed17 versus the same-seed full core. These are not ablations of the final type-evidence extension; one seed has no SD. All positive and negative changes are retained.}
+\label{tab:T06_core_component_ablations}
+\small
+\resizebox{\linewidth}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+Component setting & Accuracy (\%) & Weighted F1 (\%) & Macro F1 (\%) & Δ accuracy (pp) & Δ weighted F1 (pp) \\
+\midrule
+Full core GNN & 50.0114 & 42.4206 & 41.8796 & 0.0000 & 0.0000 \\
+Without spatial branch & 47.7485 & 40.6724 & 30.1578 & -2.2629 & -1.7482 \\
+Without temporal branch & 53.9345 & 51.0650 & 57.4794 & 3.9231 & 8.6445 \\
+Uniform spatial weights & 65.1069 & 57.2542 & 50.2360 & 15.0955 & 14.8336 \\
+Uniform temporal weights & 50.8585 & 41.6367 & 32.6327 & 0.8472 & -0.7839 \\
+Without relative-time encoding & 51.3873 & 43.4460 & 50.3789 & 1.3759 & 1.0254 \\
+Concatenation fusion & 65.2433 & 61.3917 & 62.9193 & 15.2320 & 18.9711 \\
+Without pretraining & 57.3857 & 49.7787 & 39.5314 & 7.3743 & 7.3582 \\
+Without auxiliary detection & 46.3214 & 38.7756 & 40.1063 & -3.6900 & -3.6449 \\
+Rewired topology control & 67.4210 & 59.3886 & 54.8265 & 17.4096 & 16.9680 \\
+Temporal order control & 51.8706 & 46.0736 & 44.9837 & 1.8592 & 3.6530 \\
+\bottomrule
+\end{tabular}
+}
+\end{table*}

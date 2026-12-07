@@ -1,0 +1,9 @@
+Dataset,Role,Rows,Classes,Flow fields,Initial sampling fraction
+cicddos,train,354343,9,81,0.02
+cicddos,validation,99078,9,81,0.02
+cicddos,test,17588,9,81,0.02
+unsw,train,142136,10,29,0.1
+unsw,validation,46207,10,29,0.1
+unsw,test,44387,10,29,0.1
+cicddos,fresh development,23465,9,81,0.01
+cicddos,fresh blind_test (not scored),23289,9,81,0.01
